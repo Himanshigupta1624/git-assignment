@@ -1,2 +1,3 @@
 Name: Himanshi GUpta
 City-New Delhi
+Skills: Python, SQL
